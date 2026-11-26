@@ -68,3 +68,11 @@ Reboot once and re-run the audit to confirm nothing rewrote the file.
 
 - [Tailscale exit node on AlmaLinux](../tailscale-exit-node-almalinux) — the
   same `accept-dns=false` rule keeps the exit node from leaking DNS.
+
+## Support this work
+
+If this project helped you, consider supporting the journey. Contributions help cover lab hardware, hosting, and future open-source networking and security work.
+
+![PayPal QR code to support Daniel Freeman's open-source projects](assets/paypal-qr.png)
+
+Scan the code with your phone camera or the PayPal app. Thank you!
